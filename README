@@ -1,0 +1,53 @@
+# 137_Clean-data_EEG (Turoman et al., 2023)
+
+**Source:** https://zenodo.org/records/8425851
+**DOI:** 10.5281/zenodo.8425851
+**License:** CC BY 4.0
+
+## Overview
+
+This is a **derivative** BIDS dataset containing preprocessed EEG data from 20 school-aged
+children who participated in a visual working memory study. The data were deposited by
+Turoman et al. in support of the manuscript "Decoding the content of working memory in
+school-aged children."
+
+## Conversion scope
+
+All 20 preprocessed EEGLAB .set files from https://zenodo.org/records/8425851 were
+converted to BIDS. Files are organized as sub-01 through sub-20 (sorted by recording date).
+No crosswalk between BIDS sub-IDs and original subject identifiers is included.
+
+Approximately 5.6 h of EEG recorded across 20 participants.
+
+## Task
+
+Task name: `wm` (working memory)
+
+Participants viewed items in a visual working memory task. EEG was recorded continuously
+and subsequently epoched. Each .set file contains the epoched data for one participant
+(64 EEG channels at 500 Hz, variable number of epochs per participant).
+
+## Preprocessing (applied by depositing authors)
+
+1. Downsampling to 500 Hz
+2. Re-referencing to average reference
+3. Bandpass filtering 1-40 Hz
+4. Interpolating bad channels
+5. Epoching
+6. Bad epoch rejection
+7. ICA with bad component rejection
+8. Baseline correction
+9. EOG channel removal
+
+Source raw recordings are not included in this deposit.
+
+## Ethics
+
+IRB approval details were not included in the upstream Zenodo deposit
+(10.5281/zenodo.8425851) or in the README provided by the depositing authors.
+Interested readers should contact the depositing authors for ethics documentation.
+
+## Citation
+
+Turoman N, Fiave PA, Zahnd C, deBettencourt MT, Vergauwe E (2023). 137_Clean-data_EEG.
+Zenodo. https://doi.org/10.5281/zenodo.8425851

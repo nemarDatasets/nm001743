@@ -1,0 +1,8 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier"
+  },
+  "group": {
+    "Description": "All participants are school-aged children"
+  }
+}

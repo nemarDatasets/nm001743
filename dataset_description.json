@@ -1,0 +1,29 @@
+{
+  "Name": "137_Clean-data_EEG (Turoman et al., 2023)",
+  "BIDSVersion": "1.9.0",
+  "Version": "1.0.0",
+  "DatasetType": "derivative",
+  "GeneratedBy": [
+    {
+      "Name": "Manual",
+      "Description": "Downsampling, average reference, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, bad epoch rejection, ICA with component rejection, baseline correction, EOG channel removal. All preprocessing performed by depositing authors prior to Zenodo deposit."
+    }
+  ],
+  "Authors": [
+    "Turoman, Nora",
+    "Fiave, Prosper Agbesi",
+    "DeBettencourt, Megan T.",
+    "Vergauwe, Evie"
+  ],
+  "License": "CC-BY-4.0",
+  "SourceDatasets": [
+    {
+      "URL": "https://zenodo.org/records/8425851",
+      "DOI": "10.5281/zenodo.8425851",
+      "Version": "1"
+    }
+  ],
+  "ReferencesAndLinks": [
+    "Turoman N, Fiave PA, Zahnd C, deBettencourt MT, Vergauwe E (2023). Decoding the content of working memory in school-aged children. Zenodo. https://doi.org/10.5281/zenodo.8425851"
+  ]
+}
