@@ -1,0 +1,51 @@
+{
+  "qc_passed": true,
+  "generated_at": "2026-12-15T18:55:00+00:00",
+  "dataset_id": "nm001743",
+  "dataset_title": "137_Clean-data_EEG (Turoman et al., 2023)",
+  "modality": "eeg",
+  "wrapper_class": "BidsEeg",
+  "tier": "light",
+  "neuralreport_mode": "route_study+validate_study",
+  "route_note": "epoched EEG: 20 participants, 500 Hz, 64 channels, working memory task",
+  "n_subjects": 20,
+  "n_recordings": 20,
+  "n_recordings_discovered": 20,
+  "recording_hours": 5.558,
+  "sampling_frequencies_hz": [
+    500.0
+  ],
+  "channel_counts": {
+    "min": 64,
+    "max": 64,
+    "median": 64.0,
+    "unique": [
+      64
+    ]
+  },
+  "bad_channel_fraction": 0.0,
+  "corrupt_recordings": 0,
+  "all_nan_recordings": 0,
+  "all_flatline_recordings": 0,
+  "neuralreport_verdict": {
+    "study": "BidsEeg",
+    "task": "wm",
+    "tier": "light",
+    "event_type": "",
+    "epoch_window": [
+      -0.2,
+      2.0
+    ],
+    "modality": "fast_ep",
+    "dataset": {
+      "n_events": 0,
+      "event_types": []
+    },
+    "qc": {
+      "n_subjects_excluded": null
+    },
+    "analyses": {},
+    "verdict": "no_signal_check",
+    "verdict_reasons": []
+  }
+}
