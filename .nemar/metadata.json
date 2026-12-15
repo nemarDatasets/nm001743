@@ -1,6 +1,11 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
+  "title": "137_Clean-data_EEG (Turoman et al., 2023)",
+  "description": "Preprocessed, epoched EEG recordings (64 channels, 500 Hz) from 20 school-aged children performing a visual working memory task. The data were deposited by the original authors in support of a study on decoding the content of working memory in children. This BIDS derivative provides cleaned EEGLAB data after filtering, re-referencing, ICA-based artifact removal and epoch rejection.",
+  "methods_description": "Depositing authors downsampled the data to 500 Hz, re-referenced to the average, applied a 1-40 Hz bandpass filter, interpolated bad channels, epoched the data, rejected bad epochs, removed bad ICA components, applied baseline correction and removed EOG channels. Raw recordings are not included.",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
   "authors": {
     "Turoman, Nora": {
       "orcid": "0000-0003-2655-8259",
@@ -28,6 +33,29 @@
       ]
     }
   },
+  "keywords": [
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "children"
+    },
+    {
+      "term": "decoding"
+    },
+    {
+      "term": "preprocessed data"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5281/zenodo.8425851",
@@ -45,54 +73,20 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "137_Clean-data_EEG (Turoman et al., 2023)",
-  "license": "CC-BY-4.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "4.55 GB (21 files)"
   ],
   "formats": [
+    ".html",
     ".json",
+    ".md",
     ".set",
     ".tsv"
   ],
-  "description": "A derivative BIDS dataset of preprocessed EEG from 20 school-aged children performing a visual working memory task. Data are epoched, 64-channel recordings at 500 Hz, deposited by the original authors (Turoman et al.) on Zenodo (10.5281/zenodo.8425851) to support a study on decoding the content of working memory in children. Preprocessing included filtering, average referencing, bad channel interpolation, ICA-based artifact removal and baseline correction.",
-  "methods_description": "Continuous EEG (64 channels) was recorded during a visual working memory task and preprocessed by the depositing authors: downsampling to 500 Hz, average reference, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, bad epoch rejection, ICA component rejection, baseline correction, and EOG channel removal.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Child",
-      "subject_scheme": "MeSH"
-    },
-    {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
-    },
-    {
-      "term": "children"
-    },
-    {
-      "term": "decoding"
-    },
-    {
-      "term": "visual working memory"
-    },
-    {
-      "term": "preprocessed data"
-    }
-  ],
-  "source_hash": "83ec3f3f440514945df281748ae600dbb11d36a9482a4a7c98061762af46a8a0"
+  "source_hash": "90f27ce9c33bbd1ec13fa4fcb4dd301305432d6c3a460cf00790a87082f228f3"
 }
