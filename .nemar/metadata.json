@@ -1,0 +1,98 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "enriched",
+  "authors": {
+    "Turoman, Nora": {
+      "orcid": "0000-0003-2655-8259",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    },
+    "Fiave, Prosper Agbesi": {},
+    "DeBettencourt, Megan T.": {
+      "orcid": "0000-0002-4245-3556",
+      "affiliations": [
+        {
+          "name": "University of Chicago"
+        }
+      ]
+    },
+    "Vergauwe, Evie": {
+      "orcid": "0000-0002-7339-2370",
+      "affiliations": [
+        {
+          "name": "University of Geneva"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.8425851",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001743",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001743",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "137_Clean-data_EEG (Turoman et al., 2023)",
+  "license": "CC-BY-4.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "4.55 GB (21 files)"
+  ],
+  "formats": [
+    ".json",
+    ".set",
+    ".tsv"
+  ],
+  "description": "A derivative BIDS dataset of preprocessed EEG from 20 school-aged children performing a visual working memory task. Data are epoched, 64-channel recordings at 500 Hz, deposited by the original authors (Turoman et al.) on Zenodo (10.5281/zenodo.8425851) to support a study on decoding the content of working memory in children. Preprocessing included filtering, average referencing, bad channel interpolation, ICA-based artifact removal and baseline correction.",
+  "methods_description": "Continuous EEG (64 channels) was recorded during a visual working memory task and preprocessed by the depositing authors: downsampling to 500 Hz, average reference, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, bad epoch rejection, ICA component rejection, baseline correction, and EOG channel removal.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Child",
+      "subject_scheme": "MeSH"
+    },
+    {
+      "term": "Memory, Short-Term",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+    },
+    {
+      "term": "children"
+    },
+    {
+      "term": "decoding"
+    },
+    {
+      "term": "visual working memory"
+    },
+    {
+      "term": "preprocessed data"
+    }
+  ],
+  "source_hash": "83ec3f3f440514945df281748ae600dbb11d36a9482a4a7c98061762af46a8a0"
+}
