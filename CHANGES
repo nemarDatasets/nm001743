@@ -1,2 +1,8 @@
-1.0.0 2026-12-15
+1.0.1	2026-12-20
+  - Added verified University of Geneva Ethical Commission (CUREG_2021-05-49) ethics approval and the Cortex DOI citation.
+  - Replaced the abridged LICENSE with the official CC-BY-4.0 text.
+  - Added the directory layout and Events note to README.md.
+  - Normalized tab-separated version/date headers in CHANGES.
+
+1.0.0	2026-12-15
   - Initial BIDS conversion from Zenodo deposit 10.5281/zenodo.8425851
