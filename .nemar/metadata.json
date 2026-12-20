@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2023)",
-  "description": "Preprocessed, epoched EEG recordings (64 channels, 500 Hz) from 20 school-aged children performing a visual working memory task. The data were deposited by the original authors in support of a study on decoding the content of working memory in children. This BIDS derivative provides cleaned EEGLAB data after filtering, re-referencing, ICA-based artifact removal and epoch rejection.",
-  "methods_description": "Depositing authors downsampled the data to 500 Hz, re-referenced to the average, applied a 1-40 Hz bandpass filter, interpolated bad channels, epoched the data, rejected bad epochs, removed bad ICA components, applied baseline correction and removed EOG channels. Raw recordings are not included.",
+  "description": "A BIDS-formatted derivative dataset of preprocessed, epoched EEG recordings from 20 school-aged children performing a visual working memory task. Data were recorded with 64 channels at 500 Hz, totaling about 5.56 hours. Preprocessing was performed by the depositing authors before the Zenodo deposit. The dataset supports decoding of working memory content in children. Note: the source Zenodo deposit (10.5281/zenodo.8425851) credits C. Zahnd as a co-author, whereas the associated Cortex article's author list does not include Zahnd.",
+  "methods_description": "Preprocessing by the depositing authors comprised downsampling to 500 Hz, average re-referencing, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, bad epoch rejection, ICA-based component rejection, baseline correction, and EOG channel removal. Recordings are pre-epoched EEGLAB .set files with 64 EEG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -35,10 +35,7 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "Memory, Short-Term",
@@ -71,6 +68,11 @@
       "identifier": "https://nemar.org/dataset/nm001743",
       "identifier_type": "URL",
       "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.cortex.2023.10.019",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
     }
   ],
   "resource_type_general": "Dataset",
@@ -88,5 +90,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "90f27ce9c33bbd1ec13fa4fcb4dd301305432d6c3a460cf00790a87082f228f3"
+  "source_hash": "8b7fd8b71cca8ce8465df41347b32f62aa2206b2b3ac880b6b02fb3383bb2ca8"
 }
