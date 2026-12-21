@@ -1,3 +1,7 @@
+1.0.3	2026-12-21
+  - Replaced truncated sub-01 and sub-20 EEGLAB .set files with complete MD5-verified Zenodo 8425851 source files.
+  - Removed auxiliary OSF link without license metadata, dangling code/ note, and worker tag in derivatives/neuralreport/report.html; bumped Version.
+
 1.0.1	2026-12-20
   - Added verified University of Geneva Ethical Commission (CUREG_2021-05-49) ethics approval and the Cortex DOI citation.
   - Replaced the abridged LICENSE with the official CC-BY-4.0 text.

@@ -8,7 +8,7 @@ Automated signal quality and feasibility summary for `137_Clean-data_EEG (Turoma
 - **NeuralReport Mode**: route_study+validate_study
 - **Subjects Analyzed**: 20
 - **Recordings Loaded**: 20 / 20
-- **Total Recording Duration**: 5.5580 hours
+- **Total Recording Duration**: 5.5614 hours (20,021.1 s across 6,067 epochs × 1,650 samples @ 500 Hz; ~5.56 h)
 - **Sampling Frequencies (Hz)**: 500.0
 - **Channel Counts**: {'min': 64, 'max': 64, 'median': 64.0, 'unique': [64]}
 - **Bad Channel Fraction**: 0.0

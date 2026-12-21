@@ -63,10 +63,7 @@ derivatives/neuralreport/
 └── summary.json
 ```
 
-There are no `code/` or `sourcedata/` directories in this repository.
-
 ## References
 
 - Turoman N, Fiave PA, Zahnd C, deBettencourt MT, Vergauwe E (2023). 137_Clean-data_EEG. Zenodo. https://doi.org/10.5281/zenodo.8425851
 - Turoman N, Fiave PA, DeBettencourt MT, Vergauwe E (2023). Decoding the content of working memory in school-aged children. *Cortex*. https://doi.org/10.1016/j.cortex.2023.10.019
-- OSF preprocessing details: https://osf.io/hrwtb/
