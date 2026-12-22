@@ -1,3 +1,7 @@
+1.0.4	2026-12-22
+  - Normalized participants.tsv line endings to Unix LF and aligned epoch window [-0.3, 2.998] s, embedded event counts (12,129 events across 12 condition types), and sidecar vs sample-count durations across README.md and derivatives/neuralreport/.
+  - Corrected the contributor note in .nemar/metadata.json regarding the Cortex article author list.
+
 1.0.3	2026-12-21
   - Replaced truncated sub-01 and sub-20 EEGLAB .set files with complete MD5-verified Zenodo 8425851 source files.
   - Removed auxiliary OSF link without license metadata, dangling code/ note, and worker tag in derivatives/neuralreport/report.html; bumped Version.

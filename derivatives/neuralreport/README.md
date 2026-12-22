@@ -12,4 +12,4 @@ Automated signal quality and feasibility summary for `137_Clean-data_EEG (Turoma
 - **Sampling Frequencies (Hz)**: 500.0
 - **Channel Counts**: {'min': 64, 'max': 64, 'median': 64.0, 'unique': [64]}
 - **Bad Channel Fraction**: 0.0
-- **Note**: Data are epoched EEGLAB .set files (preprocessed by depositing authors: downsample 500 Hz, average ref, 1-40 Hz bandpass, bad channel interpolation, epoching, bad epoch rejection, ICA, baseline correction, EOG removal). RecordingDuration sum from sidecars.
+- **Note**: Data are epoched (`[-0.3, 2.998] s`) EEGLAB `.set` files (`12,129` embedded events; preprocessed by depositing authors: downsample 500 Hz, average ref, 1-40 Hz bandpass, bad channel interpolation, epoching, bad epoch rejection, ICA, baseline correction, EOG removal). RecordingDuration sum from sidecars.

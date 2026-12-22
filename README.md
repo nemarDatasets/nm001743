@@ -20,7 +20,7 @@ All 20 preprocessed EEGLAB .set files from https://zenodo.org/records/8425851 we
 - Re-referencing to average reference
 - Bandpass filtering 1-40 Hz
 - Interpolating bad channels
-- Epoching (variable epochs: 202-371 per participant)
+- Epoching (`[-0.3, 2.998]` s relative to stimulus onset, 1,650 samples at 500 Hz; variable epochs: 202-371 per participant, 6,067 epochs total)
 - Bad epoch rejection
 - ICA with bad component rejection
 - Baseline correction
@@ -36,11 +36,11 @@ Data are anonymized as `sub-01` through `sub-20` and contain no directly identif
 
 ## Participants
 
-20 participants (`sub-01` through `sub-20`), 20 EEGLAB `.set` recordings, 64 EEG channels per recording, 500 Hz, ~5.56 h total (20008.9 s summed `RecordingDuration` from sidecars).
+20 participants (`sub-01` through `sub-20`), 20 EEGLAB `.set` recordings, 64 EEG channels per recording, 500 Hz, ~5.56 h total (`20,008.966 s` / `5.5580 h` summed `RecordingDuration` from sidecars using `(1650 - 1) / 500 * epochs`, corresponding to `20,021.1 s` / `5.5614 h` across `6,067` epochs × `1,650` samples at `500 Hz`).
 
 ## Events
 
-No `*_events.tsv` files are present because these are pre-epoched EEGLAB `.set` files created by the depositing authors. Epoch/trial metadata is embedded inside the EEGLAB `.set` epoch structures.
+No `*_events.tsv` files are present because these are pre-epoched EEGLAB `.set` files (`[-0.3, 2.998]` s, 1,650 samples/epoch) created by the depositing authors. Trial metadata (`12,129` embedded events across `6,067` epochs and `12` event types: `condition 1`–`condition 6`, `condition 11`–`condition 16`) is stored inside the EEGLAB `.set` `event` and `epoch` structures.
 
 ## Directory layout
 
