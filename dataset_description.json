@@ -1,7 +1,7 @@
 {
   "Name": "137_Clean-data_EEG (Turoman et al., 2023)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.4",
+  "Version": "1.0.5",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
@@ -24,10 +24,10 @@
     }
   ],
   "ReferencesAndLinks": [
-    "Turoman N, Fiave PA, Zahnd C, deBettencourt MT, Vergauwe E (2023). Decoding the content of working memory in school-aged children. Zenodo. https://doi.org/10.5281/zenodo.8425851",
-    "https://doi.org/10.1016/j.cortex.2023.10.019"
+    "Turoman N, Fiave PA, DeBettencourt MT, Vergauwe E (2023). 137_Clean-data_EEG. Zenodo. https://doi.org/10.5281/zenodo.8425851",
+    "Turoman N, Fiave PA, Zahnd C, deBettencourt MT, Vergauwe E (2023). Decoding the content of working memory in school-aged children. Cortex. https://doi.org/10.1016/j.cortex.2023.10.019"
   ],
   "EthicsApprovals": [
-    "This study was approved by the University of Geneva Ethical Commission (approval code: CUREG_2021-05-49). Informed consent was obtained from parents/caregivers and verbal assent was obtained from children before participating in the study."
+    "All research procedures were approved by the University of Geneva Ethical Commission (approval code: CUREG_2021-05-49). Informed consent was obtained from parents/caregivers and verbal assent was obtained from children before participating in the study."
   ]
 }
