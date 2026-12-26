@@ -1,9 +1,9 @@
 {
   "version": "2.0",
-  "pipeline_stage": "enriched",
+  "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2022)",
-  "description": "Preprocessed, epoched EEG recordings from 20 school-aged children performing a working memory task with visual, spatial and verbal stimuli, deposited to support a study on decoding working memory content in children. Data were recorded with a 64-channel BioSemi system and then downsampled to 500 Hz, average-referenced, filtered at 1-40 Hz, and cleaned of artifacts with ICA and epoch rejection. The dataset is a BIDS derivative of EEGLAB .set files.",
-  "methods_description": "EEG was recorded with a BioSemi ActiveTwo amplifier and a 64-electrode gel headcap (10/20 layout), referenced online to Cz and digitized at 2048 Hz. Preprocessing by the depositing authors included downsampling to 500 Hz, average re-referencing, 1-40 Hz bandpass filtering, bad channel interpolation, epoching (-0.3 to 2.998 s), bad epoch rejection, ICA component rejection, baseline correction, and EOG channel removal.",
+  "description": "Preprocessed, epoched EEG recorded from 20 school-aged children while they played a working memory game with visual, spatial and verbal conditions. The data are a BIDS derivative of a Zenodo deposit, with 6,067 retained epochs from 64-channel BioSemi recordings. They support research on decoding working memory content in children.",
+  "methods_description": "64-channel EEG was recorded with a BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. The authors downsampled the data to 500 Hz, re-referenced to the average, and applied a 1-40 Hz bandpass filter. They then interpolated bad channels, segmented trials, rejected bad epochs and ICA components, corrected the baseline, and removed EOG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,22 +47,13 @@
       "term": "children"
     },
     {
-      "term": "decoding"
-    },
-    {
-      "term": "preprocessed data"
-    },
-    {
-      "term": "visual working memory"
-    },
-    {
-      "term": "multivariate pattern analysis"
-    },
-    {
-      "term": "child development"
+      "term": "school-aged children"
     },
     {
       "term": "epoched data"
+    },
+    {
+      "term": "preprocessed data"
     }
   ],
   "related_identifiers": [
@@ -102,5 +93,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "f768345667e5afea6616fd47addf892ac6d46dc8a6c63f369981d1e9864bfa48"
+  "source_hash": "07ba42697fecc5471387afb8f6a392507aaaaf80e124799b7a6d14b17da3b5a8"
 }
