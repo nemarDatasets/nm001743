@@ -1,3 +1,8 @@
+1.0.6	2026-12-26
+  - Removed source identifiers, dates and paths from EEGLAB headers and refreshed NeuralReport.
+  - Corrected the Zenodo release ordinal, citation and creator list for 10.5281/zenodo.8425851.
+  - Documented cohort coverage, task conditions and epoch durations in the README and EEG sidecars.
+
 1.0.5	2026-12-25
   - Quoted the ethics and consent statement exactly as it appears in the associated Cortex paper.
   - Corrected the Zenodo and Cortex reference author lists and titles.

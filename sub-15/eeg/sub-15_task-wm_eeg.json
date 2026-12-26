@@ -1,6 +1,6 @@
 {
   "TaskName": "wm",
-  "TaskDescription": "Working memory task from the study 'Decoding the content of working memory in school-aged children'. EEG recorded while children performed a visual working memory task. Full preprocessing pipeline applied by depositing authors (see GeneratedBy).",
+  "TaskDescription": "Children maintained visual, spatial or verbal information during a working memory game.",
   "Manufacturer": "BioSemi",
   "ManufacturersModelName": "ActiveTwo",
   "PowerLineFrequency": 50,
@@ -13,10 +13,12 @@
         1,
         40
       ],
-      "RollOff": "n/a"
+      "RollOff": "12 dB/octave, applied forward and backward"
     }
   },
   "HardwareFilters": "n/a",
   "EEGChannelCount": 64,
-  "RecordingDuration": 1035.572
+  "RecordingDuration": 1036.2,
+  "RecordingType": "epoched",
+  "EpochLength": 3.3
 }

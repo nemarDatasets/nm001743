@@ -1,8 +1,8 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "137_Clean-data_EEG (Turoman et al., 2023)",
-  "description": "Preprocessed, epoched EEG recordings from 20 school-aged children performing a visual working memory task, deposited to support a study on decoding working memory content in children. Data were recorded with a 64-channel BioSemi system and then downsampled to 500 Hz, average-referenced, filtered at 1-40 Hz, and cleaned of artifacts with ICA and epoch rejection. The dataset is a BIDS derivative of EEGLAB .set files.",
+  "title": "137_Clean-data_EEG (Turoman et al., 2022)",
+  "description": "Preprocessed, epoched EEG recordings from 20 school-aged children performing a working memory task with visual, spatial and verbal stimuli, deposited to support a study on decoding working memory content in children. Data were recorded with a 64-channel BioSemi system and then downsampled to 500 Hz, average-referenced, filtered at 1-40 Hz, and cleaned of artifacts with ICA and epoch rejection. The dataset is a BIDS derivative of EEGLAB .set files.",
   "methods_description": "EEG was recorded with a BioSemi ActiveTwo amplifier and a 64-electrode gel headcap (10/20 layout), referenced online to Cz and digitized at 2048 Hz. Preprocessing by the depositing authors included downsampling to 500 Hz, average re-referencing, 1-40 Hz bandpass filtering, bad channel interpolation, epoching (-0.3 to 2.998 s), bad epoch rejection, ICA component rejection, baseline correction, and EOG channel removal.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
@@ -16,7 +16,7 @@
       ]
     },
     "Fiave, Prosper Agbesi": {},
-    "DeBettencourt, Megan T.": {
+    "DeBettencourt, Megan": {
       "orcid": "0000-0002-4245-3556",
       "affiliations": [
         {
