@@ -50,7 +50,6 @@ sub-<label>/
     sub-<label>_task-wm_eeg.set
     sub-<label>_task-wm_eeg.json
     sub-<label>_task-wm_channels.tsv
-    sub-<label>_task-wm_events.tsv
 derivatives/
   neuralreport/
     report.html
