@@ -1,3 +1,5 @@
+[![DOI](https://img.shields.io/badge/DOI-10.82901%2Fnemar.nm001743-blue)](https://doi.org/10.82901/nemar.nm001743)
+
 # 137_Clean-data_EEG (Turoman et al., 2022)
 
 This BIDS derivative contains preprocessed, epoched EEG from 20 school-aged children who played a working memory game. The label `task-wm` covers visual, spatial and verbal conditions.
