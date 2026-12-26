@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2022)",
-  "description": "Preprocessed, epoched 64-channel EEG from 20 school-aged children performing a working memory game with visual, spatial and verbal content conditions. The data are a BIDS derivative of a Zenodo deposit, with downsampling, average re-referencing, 1-40 Hz filtering, bad-channel interpolation, epoch and ICA-component rejection, and baseline correction already applied. They support decoding of working memory content in children.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, average-referenced, and band-pass filtered at 1-40 Hz. Bad channels were interpolated, trials were segmented into epochs from -300 to 2998 ms, and bad epochs and ICA components were rejected. Baselines were corrected and EOG channels removed.",
+  "description": "This BIDS derivative contains preprocessed, epoched 64-channel EEG from 20 school-aged children performing a working memory game with visual, spatial and verbal content conditions. Data were downsampled, average-referenced, band-pass filtered (1-40 Hz), cleaned of bad channels, epochs and ICA components, and baseline-corrected. It comprises 6,067 retained epochs and supports decoding of working memory content in children.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Preprocessing involved downsampling to 500 Hz, average re-referencing, 1-40 Hz filtering, interpolation of bad channels, epoching (-300 to 2998 ms), rejection of bad epochs and ICA components, baseline correction and removal of EOG channels.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -38,19 +38,13 @@
       "term": "EEG"
     },
     {
-      "term": "Memory, Short-Term",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D008570"
+      "term": "working memory"
     },
     {
       "term": "children"
     },
     {
       "term": "decoding"
-    },
-    {
-      "term": "child development"
     },
     {
       "term": "preprocessed data"
@@ -84,7 +78,7 @@
     "eeg"
   ],
   "sizes": [
-    "5.00 GB (23 files)"
+    "9.78 GB (43 files)"
   ],
   "formats": [
     ".html",
@@ -93,5 +87,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "5c9e8e89eaa32ca3322922283bd210966057ab32439f4eb026a2819c74340649"
+  "source_hash": "802c1c121f48cb56467e24e854d6e3947f8b447da931f01f79f51064fec6c06a"
 }
