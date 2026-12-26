@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2022)",
-  "description": "Preprocessed, epoched 64-channel EEG from 20 school-aged children performing a working memory game with visual, spatial and verbal content conditions. The derivative is a BIDS conversion of a Zenodo deposit and contains 6,067 retained epochs, each spanning -300 to 2998 ms relative to stimulus onset. It supports study of decoding working memory content in children.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Preprocessing included downsampling to 500 Hz, average re-referencing, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, rejection of bad epochs and ICA components, baseline correction (-300 to 0 ms) and removal of EOG channels.",
+  "description": "Preprocessed, epoched 64-channel EEG from 20 school-aged children performing a working memory game with visual, spatial and verbal content conditions. The data are a BIDS derivative of a Zenodo deposit, with downsampling, average re-referencing, 1-40 Hz filtering, bad-channel interpolation, epoch and ICA-component rejection, and baseline correction already applied. They support decoding of working memory content in children.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, average-referenced, and band-pass filtered at 1-40 Hz. Bad channels were interpolated, trials were segmented into epochs from -300 to 2998 ms, and bad epochs and ICA components were rejected. Baselines were corrected and EOG channels removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,10 +47,10 @@
       "term": "children"
     },
     {
-      "term": "child development"
+      "term": "decoding"
     },
     {
-      "term": "multivariate decoding"
+      "term": "child development"
     },
     {
       "term": "preprocessed data"
@@ -93,5 +93,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "fe7ca48ccf1be05c08eb7c201a5ecee2c2e0cdc8c3507a35d0a136a126b5fe10"
+  "source_hash": "5c9e8e89eaa32ca3322922283bd210966057ab32439f4eb026a2819c74340649"
 }
