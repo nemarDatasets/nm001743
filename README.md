@@ -35,3 +35,24 @@ See `derivatives/neuralreport/report.html` for signal quality checks.
 The [full-text study preprint](https://pmc.ncbi.nlm.nih.gov/articles/PMC9934641/) reports the following in Methods.
 
 > All research procedures were approved by the University of Geneva Ethical Commission (approval code: CUREG_2021-05-49). Informed consent was obtained from parents/caregivers and verbal assent was obtained from children before participating in the study.
+
+## File Layout
+
+```text
+dataset_description.json
+participants.tsv
+participants.json
+README.md
+CHANGES
+LICENSE
+sub-<label>/
+  eeg/
+    sub-<label>_task-wm_eeg.set
+    sub-<label>_task-wm_eeg.json
+    sub-<label>_task-wm_channels.tsv
+    sub-<label>_task-wm_events.tsv
+derivatives/
+  neuralreport/
+    report.html
+```
+
