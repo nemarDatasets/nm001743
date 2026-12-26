@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2022)",
-  "description": "Preprocessed, epoched EEG from 20 school-aged children who played a working memory game with visual, spatial and verbal conditions. The BIDS derivative contains 6,067 retained epochs recorded with a 64-channel BioSemi system. Data were downsampled, average-referenced, band-pass filtered at 1-40 Hz and cleaned of bad channels, epochs and ICA components. It supports decoding of working memory content in children.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, re-referenced to the average, filtered at 1-40 Hz, and bad channels were interpolated. Trials were epoched, bad epochs and ICA components rejected, the baseline (-300 to 0 ms) corrected, and EOG channels removed.",
+  "description": "A BIDS derivative of preprocessed, epoched 64-channel EEG from 20 school-aged children who played a working memory game with visual, spatial and verbal conditions. The data were cleaned by the source authors: downsampled, average-referenced, band-pass filtered at 1-40 Hz, with bad channels interpolated, bad epochs and ICA components rejected, and baseline corrected. In total, 6,067 retained epochs are provided, one EEGLAB recording per participant.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, re-referenced to the average, and filtered at 1-40 Hz. Bad channels were interpolated, trials were epoched, bad epochs and ICA components were rejected, the baseline (-300 to 0 ms) was corrected, and EOG channels were removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,10 +47,13 @@
       "term": "children"
     },
     {
-      "term": "decoding"
+      "term": "child development"
     },
     {
-      "term": "preprocessed data"
+      "term": "epoched data"
+    },
+    {
+      "term": "decoding"
     }
   ],
   "related_identifiers": [
@@ -81,7 +84,7 @@
     "eeg"
   ],
   "sizes": [
-    "9.78 GB (43 files)"
+    "4.79 GB (21 files)"
   ],
   "formats": [
     ".html",
@@ -90,5 +93,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "918b349f0d0687846c113a745f04fbff72a764ca47bfa9c190a7cab44b291aef"
+  "source_hash": "6cf0b20edbcf3c73ffbd159daf072610a8843fc680b4526dfc1fe186ccb791b2"
 }
