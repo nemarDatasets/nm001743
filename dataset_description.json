@@ -1,12 +1,12 @@
 {
   "Name": "137_Clean-data_EEG (Turoman et al., 2022)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.6",
+  "Version": "1.0.7",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
       "Name": "Manual",
-      "Description": "Downsampling, average reference, 1-40 Hz bandpass filtering, bad channel interpolation, epoching, bad epoch rejection, ICA with component rejection, baseline correction, EOG channel removal. All preprocessing performed by depositing authors prior to Zenodo deposit."
+      "Description": "The source authors downsampled the EEG, applied an average reference and a 1–40 Hz bandpass filter, interpolated bad channels, epoched the data, rejected bad epochs and ICA components, corrected the baseline and removed EOG channels."
     }
   ],
   "Authors": [

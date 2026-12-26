@@ -3,6 +3,9 @@
     "Description": "Participant identifier"
   },
   "group": {
-    "Description": "All participants are school-aged children"
+    "Description": "Age group of the study cohort",
+    "Levels": {
+      "children": "School-aged children"
+    }
   }
 }

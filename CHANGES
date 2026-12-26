@@ -1,3 +1,7 @@
+1.0.7	2026-12-26
+  - Added the stimulus code key, trial counts and five single-marker exceptions to the README.
+  - Cited the preprocessing and analysis scripts, linked the ethics quotation to the study preprint and defined the participant group in participants.json.
+
 1.0.6	2026-12-26
   - Removed source identifiers, dates and paths from EEGLAB headers and refreshed NeuralReport.
   - Corrected the Zenodo release ordinal, citation and creator list for 10.5281/zenodo.8425851.
