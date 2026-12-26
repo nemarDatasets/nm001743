@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "137_Clean-data_EEG (Turoman et al., 2022)",
-  "description": "Preprocessed, epoched EEG recorded from 20 school-aged children playing a working memory game with visual, spatial and verbal conditions. The BIDS derivative contains 6,067 retained epochs of 64-channel BioSemi data that were downsampled, average-referenced, band-pass filtered at 1-40 Hz and cleaned of bad channels, epochs and ICA components. It supports research on decoding the content of working memory in children.",
-  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, re-referenced to the average and filtered at 1-40 Hz. Bad channels were interpolated, trials segmented, bad epochs and ICA components rejected, baseline corrected (-300 to 0 ms) and EOG channels removed.",
+  "description": "Preprocessed, epoched EEG from 20 school-aged children who played a working memory game with visual, spatial and verbal conditions. The BIDS derivative contains 6,067 retained epochs recorded with a 64-channel BioSemi system. Data were downsampled, average-referenced, band-pass filtered at 1-40 Hz and cleaned of bad channels, epochs and ICA components. It supports decoding of working memory content in children.",
+  "methods_description": "EEG was recorded with a 64-channel BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. Data were downsampled to 500 Hz, re-referenced to the average, filtered at 1-40 Hz, and bad channels were interpolated. Trials were epoched, bad epochs and ICA components rejected, the baseline (-300 to 0 ms) corrected, and EOG channels removed.",
   "license": "CC-BY-4.0",
   "dataset_type": "derivative",
   "authors": {
@@ -47,13 +47,10 @@
       "term": "children"
     },
     {
-      "term": "child development"
-    },
-    {
       "term": "decoding"
     },
     {
-      "term": "epoched data"
+      "term": "preprocessed data"
     }
   ],
   "related_identifiers": [
@@ -93,5 +90,5 @@
     ".set",
     ".tsv"
   ],
-  "source_hash": "04589e711d3acc12a2cc816899f86e13b952e33bbf307bd79a1c9f868556a2ed"
+  "source_hash": "918b349f0d0687846c113a745f04fbff72a764ca47bfa9c190a7cab44b291aef"
 }
