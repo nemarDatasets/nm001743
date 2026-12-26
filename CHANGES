@@ -1,3 +1,6 @@
+1.0.8	2026-12-26
+  - Cleared numeric EEGLAB clock vectors in all 20 recordings without changing signal samples or events. Regenerated NeuralReport.
+
 1.0.7	2026-12-26
   - Added the stimulus code key, trial counts and five single-marker exceptions to the README.
   - Cited the preprocessing and analysis scripts, linked the ethics quotation to the study preprint and defined the participant group in participants.json.

@@ -12,7 +12,7 @@ The [Cortex paper](https://doi.org/10.1016/j.cortex.2023.10.019) reports five ex
 
 The authors recorded 64 EEG channels with a BioSemi ActiveTwo system at 2048 Hz, referenced online to Cz. They downsampled to 500 Hz, re-referenced to the average, filtered at 1–40 Hz, interpolated bad channels, segmented trials, rejected bad epochs and ICA components, corrected the baseline and removed EOG channels.
 
-For this conversion, the EEGLAB dataset and file names use BIDS labels. The current files omit local paths, comments, command history and file creation timestamps. The [preprocessing script](https://osf.io/hrwtb/files/osfstorage/6372653007a7d420f7b95dec) specifies a baseline from −300 to 0 ms.
+For this conversion, the EEGLAB dataset and file names use BIDS labels. The current files omit local paths, comments, command history and file creation timestamps. The six values in each EEGLAB `etc.T0` clock vector are zero. The [preprocessing script](https://osf.io/hrwtb/files/osfstorage/6372653007a7d420f7b95dec) specifies a baseline from −300 to 0 ms.
 
 ## Epochs and events
 

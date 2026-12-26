@@ -1,7 +1,7 @@
 {
   "Name": "137_Clean-data_EEG (Turoman et al., 2022)",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.7",
+  "Version": "1.0.8",
   "DatasetType": "derivative",
   "GeneratedBy": [
     {
